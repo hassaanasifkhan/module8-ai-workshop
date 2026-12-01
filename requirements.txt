@@ -1,0 +1,13 @@
+langchain>=1,<2
+langgraph
+langchain-community
+langchain-google-genai
+faiss-cpu
+rank-bm25
+flashrank
+python-dotenv
+streamlit
+pandas
+ipykernel
+
+langchain-text-splitters

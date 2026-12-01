@@ -1,0 +1,9 @@
+customer_id,customer_name,destination,bundle_code,bundle_status,roaming_enabled,data_allowance_mb,data_used_mb,charged_amount_pkr,transaction_reference,transaction_date,payment_status
+TRAIN-0042,Sara,"Dubai, UAE",RB-7D-1GB,Active,False,1024,250,1500,TRN-2601,2026-11-26,Charged
+TRAIN-0043,Ali,"Dubai, UAE",RB-7D-2GB,Active,True,2048,2048,2400,TRN-2602,2026-11-27,Charged
+TRAIN-0044,Hira,"Dubai, UAE",RB-3D-1GB,Expired,True,1024,120,900,TRN-2603,2026-11-20,Charged
+TRAIN-0045,Omar,"Riyadh, Saudi Arabia",RB-7D-1GB,Active,True,1024,100,1500,TRN-2604,2026-11-27,Charged
+TRAIN-0046,Ayesha,"Doha, Qatar",RB-14D-5GB,Active,False,5120,0,4800,TRN-2605,2026-11-28,Charged
+TRAIN-0047,Bilal,"Dubai, UAE",RB-7D-2GB,Pending,True,2048,0,2400,TRN-2606,2026-11-30,Pending
+TRAIN-0048,Noor,"Dubai, UAE",RB-7D-1GB,Active,True,1024,0,1500,TRN-2607,2026-11-30,Charged
+TRAIN-0049,Zain,"Karachi, Pakistan",LB-7D-1GB,Active,False,1024,300,250,TRN-2608,2026-11-28,Charged

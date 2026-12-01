@@ -1,0 +1,31 @@
+Company HR Policy - Sample Dataset
+
+Annual Leave Policy:
+All permanent employees receive 20 paid annual leaves per year. Annual leave requests must be submitted at least 5 working days in advance.
+
+Sick Leave Policy:
+Employees receive 10 paid sick leaves per year. A medical certificate is required for absences exceeding 2 consecutive days.
+
+Working Hours:
+Standard working hours are Monday to Friday, 9 AM to 5 PM. Employees receive a one-hour lunch break.
+
+Remote Work Policy:
+Employees can work remotely twice a week with approval from their line manager.
+
+Medical Insurance:
+The company provides medical insurance coverage of PKR 500,000 per year for each permanent employee.
+
+Probation Policy:
+New employees undergo a probation period of 3 months. Performance is evaluated before confirmation.
+
+Travel Allowance:
+Employees travelling for official business receive a daily allowance of PKR 5,000.
+
+Performance Review:
+Performance reviews are conducted twice a year in June and December.
+
+Training Policy:
+Each employee receives an annual professional development budget of PKR 50,000.
+
+Resignation Policy:
+Permanent employees must provide a notice period of 30 days before resignation.
